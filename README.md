@@ -47,13 +47,13 @@ If it cannot be solved, then worrying is useless."</i>
 
 <sub><b>BACKEND & DATABASES</b></sub>
 
-<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" title="Node.js" alt="Node.js" />
-<img src="https://skillicons.dev/icons?i=express&theme=dark" title="Express.js" alt="Express.js" />
-<img src="https://skillicons.dev/icons?i=dotnet&theme=dark" title=".NET" alt=".NET" />
-<img src="https://skillicons.dev/icons?i=graphql&theme=dark" title="GraphQL" alt="GraphQL" />
-<img src="https://skillicons.dev/icons?i=postgres&theme=dark" title="PostgreSQL" alt="PostgreSQL" />
-<img src="https://skillicons.dev/icons?i=redis&theme=dark" title="Redis" alt="Redis" />
-<img src="https://skillicons.dev/icons?i=elasticsearch&theme=dark" title="Elasticsearch" alt="Elasticsearch" />
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" title="Node.js" alt="Node.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=express&theme=dark" title="Express.js" alt="Express.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=dotnet&theme=dark" title=".NET" alt=".NET" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=graphql&theme=dark" title="GraphQL" alt="GraphQL" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" title="PostgreSQL" alt="PostgreSQL" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=redis&theme=dark" title="Redis" alt="Redis" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=elasticsearch&theme=dark" title="Elasticsearch" alt="Elasticsearch" style="pointer-events: none;"/>
 
 <br><br>
 
