@@ -44,6 +44,8 @@ If it cannot be solved, then worrying is useless."</i>
 
 <sub><b>FRONTEND & MOBILE</b></sub>
 
+<img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML5" alt="HTML5" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=css&theme=dark" title="CSS3" alt="CSS3" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=vue&theme=dark" title="Vue.js" alt="Vue.js" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js" style="pointer-events: none;"/>
