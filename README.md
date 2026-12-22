@@ -35,13 +35,22 @@ If it cannot be solved, then worrying is useless."</i>
 
 <sub><b>LANGUAGES</b></sub>
 
-<img src="https://skillicons.dev/icons?i=js,ts,go,cs&theme=dark" alt="Programming Languages" />
+<img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" alt="JavaScript" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" title="TypeScript" alt="TypeScript" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=go&theme=dark" title="Go" alt="Go" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=cs&theme=dark" title="C#" alt="C#" style="pointer-events: none;"/>
 
 <br><br>
 
 <sub><b>FRONTEND & MOBILE</b></sub>
 
-<img src="https://skillicons.dev/icons?i=react,vue,nextjs,nuxtjs,redux,tailwind,vite&theme=dark" alt="Frontend Technologies" />
+<img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=vue&theme=dark" title="Vue.js" alt="Vue.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=nuxtjs&theme=dark" title="Nuxt.js" alt="Nuxt.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=redux&theme=dark" title="Redux" alt="Redux" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" title="Tailwind CSS" alt="Tailwind CSS" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=vite&theme=dark" title="Vite" alt="Vite" style="pointer-events: none;"/>
 
 <br><br>
 
@@ -59,7 +68,13 @@ If it cannot be solved, then worrying is useless."</i>
 
 <sub><b>DEVOPS & DEVELOPMENT TOOLS</b></sub>
 
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,gitlab,postman,jest&theme=dark" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" title="Docker" alt="Docker" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" alt="Linux" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" alt="Git" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" alt="GitHub" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=gitlab&theme=dark" title="GitLab" alt="GitLab" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" title="Postman" alt="Postman" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=jest&theme=dark" title="Jest" alt="Jest" style="pointer-events: none;"/>
 
 <br><br>
 
