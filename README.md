@@ -97,7 +97,7 @@ If it cannot be solved, then worrying is useless."</i>
 </div>
 
 <h2 align="center">🎵 Now playing</h2>
-
+<br>
 <div align="center">
 <a href="https://open.spotify.com/user/31rqsludivlgm6gfre63lojrbuzy">
 <img src="https://spotify-recently-played-readme.vercel.app/api?user=31rqsludivlgm6gfre63lojrbuzy&count=5&unique=false" />
