@@ -49,7 +49,7 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=nuxtjs&theme=dark" title="Nuxt.js" alt="Nuxt.js" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=redux&theme=dark" title="Redux" alt="Redux" style="pointer-events: none;"/>
-<img src="https://skillicons.dev/icons?i=vuex&theme=dark" title="Vuex" alt="Vuex" style="pointer-events: none;"/>
+<img src="https://img.shields.io/badge/Vuex-161B22?style=for-the-badge&logo=vue.js&logoColor=4FC08D" title="Vuex" alt="Vuex" />
 <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" title="Tailwind CSS" alt="Tailwind CSS" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=vite&theme=dark" title="Vite" alt="Vite" style="pointer-events: none;"/>
 
