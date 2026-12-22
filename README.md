@@ -35,15 +35,11 @@ If it cannot be solved, then worrying is useless."</i>
 
 <sub><b>LANGUAGES</b></sub>
 
-<br><br>
-
 <img src="https://skillicons.dev/icons?i=js,ts,go,cs&theme=dark" alt="Programming Languages" />
 
 <br><br>
 
 <sub><b>FRONTEND & MOBILE</b></sub>
-
-<br><br>
 
 <img src="https://skillicons.dev/icons?i=react,vue,nextjs,nuxtjs,redux,tailwind,vite&theme=dark" alt="Frontend Technologies" />
 
@@ -51,23 +47,17 @@ If it cannot be solved, then worrying is useless."</i>
 
 <sub><b>BACKEND & DATABASES</b></sub>
 
-<br><br>
-
 <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,graphql,postgres,redis,elasticsearch&theme=dark" alt="Backend Technologies" />
 
 <br><br>
 
 <sub><b>DEVOPS & DEVELOPMENT TOOLS</b></sub>
 
-<br><br>
-
 <img src="https://skillicons.dev/icons?i=docker,linux,git,github,gitlab,postman,jest&theme=dark" alt="Development Tools" />
 
 <br><br>
 
 <sub><b>AI-ASSISTED ENGINEERING</b></sub>
-
-<br><br>
 
 <img src="https://img.shields.io/badge/Claude_Code-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757" />
 <img src="https://img.shields.io/badge/Codex-161B22?style=for-the-badge&logoColor=white" />
