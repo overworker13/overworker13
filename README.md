@@ -10,7 +10,7 @@
 <sub>☆*: .｡. o(≧▽≦)o .｡.:*☆</sub>
 </div>
 
-<br>
+<br><br>
 
 <table align="center">
 <tr>
@@ -40,6 +40,8 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://skillicons.dev/icons?i=go&theme=dark" title="Go" alt="Go" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=cs&theme=dark" title="C#" alt="C#" style="pointer-events: none;"/>
 
+<br><br>
+
 <sub><b>FRONTEND & MOBILE</b></sub>
 
 <img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML5" alt="HTML5" style="pointer-events: none;"/>
@@ -53,6 +55,7 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://skillicons.dev/icons?i=vite&theme=dark" title="Vite" alt="Vite" style="pointer-events: none;"/>
 <img src="https://img.shields.io/badge/Vuex-161B22?style=for-the-badge&logo=vue.js&logoColor=4FC08D" title="Vuex" alt="Vuex" />
 
+<br><br>
 
 <sub><b>BACKEND & DATABASES</b></sub>
 
@@ -64,6 +67,8 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://skillicons.dev/icons?i=redis&theme=dark" title="Redis" alt="Redis" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=elasticsearch&theme=dark" title="Elasticsearch" alt="Elasticsearch" style="pointer-events: none;"/>
 
+<br><br>
+
 <sub><b>DEVOPS & DEVELOPMENT TOOLS</b></sub>
 
 <img src="https://skillicons.dev/icons?i=docker&theme=dark" title="Docker" alt="Docker" style="pointer-events: none;"/>
@@ -74,6 +79,8 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://skillicons.dev/icons?i=postman&theme=dark" title="Postman" alt="Postman" style="pointer-events: none;"/>
 <img src="https://skillicons.dev/icons?i=jest&theme=dark" title="Jest" alt="Jest" style="pointer-events: none;"/>
 
+<br><br>
+
 <sub><b>AI-ASSISTED ENGINEERING</b></sub>
 
 <img src="https://img.shields.io/badge/Claude_Code-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757" />
@@ -83,11 +90,11 @@ If it cannot be solved, then worrying is useless."</i>
 
 </div>
 
-<br>
+<br><br>
 
 <h2 align="center">⚔️ LeetCode — Problem Solving</h2>
 
-<br>
+<br><br>
 
 <div align="center">
 <div><sub><b>One problem at a time. One step closer to mastery</b></sub></div>
@@ -124,7 +131,7 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://raw.githubusercontent.com/overworker13/overworker13/89fa11f750d49ed6845609f8328fee068a6fdb56/Snake.svg" />
 </div>
 
-<br>
+<br><br>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=100&section=footer" width="100%" />
