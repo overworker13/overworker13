@@ -98,6 +98,39 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=overworker13&theme=tokyonight&hide_border=true&background=00000000" />
 </div>
 
+<br>
+
+<h2 align="center">⚔️ LeetCode — Problem Solving</h2>
+
+<div align="center">
+<sub><b>ALGORITHMS • DATA STRUCTURES • LOGICAL THINKING</b></sub>
+
+<br><br>
+
+<a href="https://leetcode.com/u/USERNAME/">
+  <img src="https://leetcard.jacoblin.cool/USERNAME?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" alt="LeetCode Stats" />
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Algorithms-161B22?style=for-the-badge&logo=leetcode&logoColor=9D7BEA" />
+<img src="https://img.shields.io/badge/Data_Structures-161B22?style=for-the-badge&logo=leetcode&logoColor=9D7BEA" />
+<img src="https://img.shields.io/badge/Problem_Solving-161B22?style=for-the-badge&logo=leetcode&logoColor=9D7BEA" />
+
+<br><br>
+
+<a href="https://leetcode.com/u/USERNAME/">
+  <img src="https://img.shields.io/badge/Explore_My_LeetCode-764BA2?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+
+<br><br>
+
+<sub><i>One problem at a time. One step closer to mastery.</i></sub>
+
+</div>
+
+<br>
+
 <h2 align="center">🎵 Now playing</h2>
 <br>
 <div align="center">
