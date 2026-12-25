@@ -115,8 +115,6 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://img.shields.io/badge/Data_Structures-161B22?style=for-the-badge&logo=leetcode&logoColor=9D7BEA" />
 <img src="https://img.shields.io/badge/Problem_Solving-161B22?style=for-the-badge&logo=leetcode&logoColor=9D7BEA" />
 
-<br><br>
-
 <a href="https://leetcode.com/u/overworker13/">
   <img src="https://img.shields.io/badge/Explore_My_LeetCode-764BA2?style=for-the-badge&logo=leetcode&logoColor=white" />
 </a>
