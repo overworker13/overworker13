@@ -105,7 +105,7 @@ If it cannot be solved, then worrying is useless."</i>
 <br>
 
 <div align="center">
-<div><b>One problem at a time. One step closer to mastery</b></div>
+<div><sub><b>One problem at a time. One step closer to mastery</b></sub></div>
 
 <a href="https://leetcode.com/u/overworker13/">
   <img src="https://leetcard.jacoblin.cool/overworker13?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" alt="LeetCode Stats" />
