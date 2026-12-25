@@ -33,31 +33,60 @@ If it cannot be solved, then worrying is useless."</i>
 
 <div align="center">
 
-<sub><b>LANGUAGES</b></sub><br>
-<img src="https://skillicons.dev/icons?i=js,ts,go,cs&theme=dark&perline=4" height="40"/>
+<sub><b>LANGUAGES</b></sub>
 
-<br>
+<img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" alt="JavaScript" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" title="TypeScript" alt="TypeScript" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=go&theme=dark" title="Go" alt="Go" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=cs&theme=dark" title="C#" alt="C#" style="pointer-events: none;"/>
 
-<sub><b>FRONTEND & MOBILE</b></sub><br>
-<img src="https://skillicons.dev/icons?i=html,css,react,vue,nextjs,nuxtjs,redux,tailwind,vite&theme=dark&perline=9" height="40"/>
+<br><br>
 
-<br>
+<sub><b>FRONTEND & MOBILE</b></sub>
 
-<sub><b>BACKEND & DATABASES</b></sub><br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,graphql,postgres,redis,elasticsearch&theme=dark&perline=7" height="40"/>
+<img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML5" alt="HTML5" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=css&theme=dark" title="CSS3" alt="CSS3" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=vue&theme=dark" title="Vue.js" alt="Vue.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=nuxtjs&theme=dark" title="Nuxt.js" alt="Nuxt.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=redux&theme=dark" title="Redux" alt="Redux" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" title="Tailwind CSS" alt="Tailwind CSS" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=vite&theme=dark" title="Vite" alt="Vite" style="pointer-events: none;"/>
+<img src="https://img.shields.io/badge/Vuex-161B22?style=for-the-badge&logo=vue.js&logoColor=4FC08D" title="Vuex" alt="Vuex" />
 
-<br>
+<br><br>
 
-<sub><b>DEVOPS & DEVELOPMENT TOOLS</b></sub><br>
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,gitlab,postman,jest&theme=dark&perline=7" height="40"/>
+<sub><b>BACKEND & DATABASES</b></sub>
 
-<br>
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" title="Node.js" alt="Node.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=express&theme=dark" title="Express.js" alt="Express.js" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=dotnet&theme=dark" title=".NET" alt=".NET" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=graphql&theme=dark" title="GraphQL" alt="GraphQL" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" title="PostgreSQL" alt="PostgreSQL" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=redis&theme=dark" title="Redis" alt="Redis" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=elasticsearch&theme=dark" title="Elasticsearch" alt="Elasticsearch" style="pointer-events: none;"/>
 
-<sub><b>AI-ASSISTED ENGINEERING</b></sub><br>
-<img src="https://img.shields.io/badge/Claude_Code-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757" height="25"/>
-<img src="https://img.shields.io/badge/Codex-161B22?style=for-the-badge&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/Cursor-161B22?style=for-the-badge&logo=cursor&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/Copilot-161B22?style=for-the-badge&logo=githubcopilot&logoColor=9D7BEA" height="25"/>
+<br><br>
+
+<sub><b>DEVOPS & DEVELOPMENT TOOLS</b></sub>
+
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" title="Docker" alt="Docker" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" alt="Linux" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" alt="Git" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" alt="GitHub" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=gitlab&theme=dark" title="GitLab" alt="GitLab" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" title="Postman" alt="Postman" style="pointer-events: none;"/>
+<img src="https://skillicons.dev/icons?i=jest&theme=dark" title="Jest" alt="Jest" style="pointer-events: none;"/>
+
+<br><br>
+
+<sub><b>AI-ASSISTED ENGINEERING</b></sub>
+
+<img src="https://img.shields.io/badge/Claude_Code-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757" />
+<img src="https://img.shields.io/badge/Codex-161B22?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Cursor-161B22?style=for-the-badge&logo=cursor&logoColor=white" />
+<img src="https://img.shields.io/badge/Copilot-161B22?style=for-the-badge&logo=githubcopilot&logoColor=9D7BEA" />
 
 </div>
 
