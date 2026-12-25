@@ -127,8 +127,6 @@ If it cannot be solved, then worrying is useless."</i>
 
 </div>
 
-<br>
-
 <h2 align="center">🎵 Now playing</h2>
 <br>
 <div align="center">
