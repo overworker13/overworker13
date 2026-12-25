@@ -102,6 +102,8 @@ If it cannot be solved, then worrying is useless."</i>
 
 <h2 align="center">⚔️ LeetCode — Problem Solving</h2>
 
+<br>
+
 <div align="center">
 <div><b>ALGORITHMS • DATA STRUCTURES • LOGICAL THINKING</b></div>
 
@@ -115,9 +117,11 @@ If it cannot be solved, then worrying is useless."</i>
 <img src="https://img.shields.io/badge/Data_Structures-161B22?style=for-the-badge&logo=leetcode&logoColor=9D7BEA" />
 <img src="https://img.shields.io/badge/Problem_Solving-161B22?style=for-the-badge&logo=leetcode&logoColor=9D7BEA" />
 
-<a href="https://leetcode.com/u/overworker13/">
-  <img src="https://img.shields.io/badge/Explore_My_LeetCode-764BA2?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
+<div> 
+  <a href="https://leetcode.com/u/overworker13/">
+    <img src="https://img.shields.io/badge/Explore_My_LeetCode-764BA2?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+</div>
 
 <sub><i>One problem at a time. One step closer to mastery.</i></sub>
 
