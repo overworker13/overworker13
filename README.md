@@ -92,14 +92,6 @@ If it cannot be solved, then worrying is useless."</i>
 
 <br>
 
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=overworker13&theme=tokyonight&hide_border=true&background=00000000" />
-</div>
-
-<br>
-
 <h2 align="center">⚔️ LeetCode — Problem Solving</h2>
 
 <br>
