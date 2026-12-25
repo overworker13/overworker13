@@ -103,7 +103,8 @@ If it cannot be solved, then worrying is useless."</i>
 <h2 align="center">⚔️ LeetCode — Problem Solving</h2>
 
 <div align="center">
-<sub><b>ALGORITHMS • DATA STRUCTURES • LOGICAL THINKING</b></sub>
+<div><b>ALGORITHMS • DATA STRUCTURES • LOGICAL THINKING</b></div>
+
 <a href="https://leetcode.com/u/overworker13/">
   <img src="https://leetcard.jacoblin.cool/overworker13?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" alt="LeetCode Stats" />
 </a>
